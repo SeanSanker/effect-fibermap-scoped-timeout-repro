@@ -1,0 +1,19 @@
+{
+  "name": "effect-fibermap-scoped-timeout-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:repro": "vitest run src/repro.test.ts"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "effect": "^3.19.18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "@effect/vitest": "^0.23.0"
+  }
+}

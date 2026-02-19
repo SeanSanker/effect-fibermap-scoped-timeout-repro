@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build/test output
+dist/
+build/
+coverage/
+
+# caches/temp
+.vite/
+*.tsbuildinfo
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files
+.env
+.env.*
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
